@@ -1,4 +1,3 @@
-# de3
 design for web, sound and funs
 
 ## サイトについて
