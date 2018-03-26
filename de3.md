@@ -1,3 +1,5 @@
+![de3](https://raw.githubusercontent.com/wiki/de3info/welcome/assets/img/logo.png)
+
 design for web, sound and funs
 
 ## サイトについて
@@ -12,7 +14,7 @@ Wordress設計を始め、単体のJavascript開発等を行っています。
 | 所属       | フリーランス |
 | 主な仕事内容| Wordpress等CMS全般設計、CSS設計、Javascript開発等のフロントエンド業務全般 |
 | 勤務地     | 東京 |
-| 連絡先    | <mailto:info@de3.in> |
+| 連絡先    | <info@de3.in> |
 
 
 ## 依頼ケース
