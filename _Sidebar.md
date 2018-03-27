@@ -1,1 +1,1 @@
-[de3 home](http://de3.in)
+[de3 Home](http://de3.in)
