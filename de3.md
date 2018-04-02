@@ -49,11 +49,11 @@ Wordress設計を始め、単体のJavascript開発等を行っています。
 ## 対応環境
 * 基本リモートワーク
 * 連絡系統
-	* Slack,Chatwork,Skypeが可能
+	* Slack,Chatwork,Skypeなど
 * ファイル連携
-	* Git,SVN,Dropbox,Google Docが可能
+	* Git,SVN,Dropbox,Google Doc,Boxなど
 * プロジェクト連携
-	* Backlog,GitHub,Redmine,MantisBTS
+	* Backlog,GitHub,Redmine,MantisBTSなど
 
 ```
 未経験言語でもドキュメント元に対応など可能です。
