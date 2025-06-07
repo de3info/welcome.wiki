@@ -41,7 +41,7 @@ Wordress設計を始め、単体のJavascript開発等を行っています。
 	* MT
 	* ESいい物件One
 * 言語
-	* PHP7
+	* PHP
 	* Javascript
 	* CSS3
 	* HTML5
